@@ -1,0 +1,7 @@
+streamlit
+wikipedia
+rapidfuzz
+openai
+
+langchain==0.1.16
+langchain-openai==0.0.6

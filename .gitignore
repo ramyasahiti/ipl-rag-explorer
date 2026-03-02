@@ -1,0 +1,8 @@
+.streamlit/
+.env
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+ipl_data.db
+*.csv
